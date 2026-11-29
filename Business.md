@@ -2299,6 +2299,7 @@
 - [Brainner](https://www.brainner.ai) - Accelerate resume screening with AI for faster hiring.. [Paid]
 - [ResumeRanker](https://resumeranker.io) - Dedicated to optimizing job seekers' resumes, increasing their chances of securing desired positions.. [Free Trial]
 - [Brighten](https://hellobrighten.com) - AI-powered employee recognition and onboarding platform for SMBs with peer kudos, milestone tracking, and automated checklists.. [Freemium]
+- [CareerBldr](https://careerbldr.com) - AI resume builder that tailors your resume to a job post, checks ATS fit and writes cover letters. [Free Trial]
 
 ### Sales
 
