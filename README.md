@@ -3205,7 +3205,8 @@ A curated list of awesome AI tools
 
 ================= Advertisement ================  
 Best AI Music: https://mubert.com/render/pricing?via=beatnc  
-Royalty-Free Music: https://mubert.com/render/pricing?via=beatnc  
+Royalty-Free Music: https://mubert.com/render/pricing?via=beatnc
+- [Make Me Rap](https://makemerap.com) - Turn any portrait photo and custom lyrics into a personalized lip-synced AI rap music video gift across 25 styles with pay-per-video pricing. [Freemium]
 
 ### Transcriber
 
