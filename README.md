@@ -2984,6 +2984,7 @@ A curated list of awesome AI tools
 - [Shownotes](https://shownotes.io) - Revolutionize audio handling with AI transcription, summarization, and multilingual support.. [Freemium]
 - [Listnr](https://listnr.ai) - Transform text to lifelike speech in 142 languages, voice cloning available.. [Paid]
 - [ElevenLabs](http://elevenlabs.io) - Revolutionize audio content with AI-driven, lifelike voice synthesis and customization.. [Freemium]
+- [AudioSmith](https://actnow.dev/audiosmith) - Open-source local Apple Silicon (MLX) macOS studio for text-to-speech, voice cloning, audiobooks, dubbing, and transcription. [Free]
 - [CrystalSound](https://crystalsound.ai) - Enhance, modify, and clarify audio with AI-driven precision and privacy.. [Freemium]
 - [Replica Studios](https://www.replicastudios.com) - Revolutionize voice production with realistic, multi-language AI technology.. [Paid]
 - [Soundraw](https://soundraw.io) - Revolutionize content with AI-generated, customizable, royalty-free music.. [Freemium]
