@@ -1025,6 +1025,7 @@ A curated list of awesome AI tools
 - [PimEyes](https://pimeyes.com) - Explore digital footprints with AI-driven facial recognition search.. [Paid]
 - [Findr](https://www.usefindr.com) - Internal search platform that lets you find any document, link, and information lightning fast using a unified search bar.. [Freemium]
 - [Helloii](https://chromewebstore.google.com) - Elevate your online searches with AI-powered conversational queries.. [Free]
+- [Present of AI](https://presentofai.com/) - Search 5,200+ dated, source-linked AI industry timeline events (CC BY 4.0) and 16,700+ daily AI job openings across 1,500+ companies.. [Free]
 
 
 ## Text Generators
