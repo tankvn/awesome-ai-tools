@@ -1354,6 +1354,7 @@ A curated list of awesome AI tools
 - [TextBuddy](https://appsumo.8odi.net) - Enhance writing clarity with AI-powered editing and multilingual support.. [Active deal]
 - [PDF Editor](https://pdfcandy.com) - AI-enhanced PDF editing with comprehensive, secure online tools.. [Paid]
 - [Paraphraser.io](https://www.paraphraser.io) - Revolutionize text rewriting with AI-powered, plagiarism-free paraphrasing.. [Free Trial]
+- [EndSchool](https://endschool.today) - AI-powered humanizer and detector that rewrites AI text to pass detection while preserving meaning. [Freemium]
 - [Wordtune](https://www.wordtune.com) - AI-powered tool enhancing writing with paraphrasing, grammar checking, and content creation.. [Freemium]
 - [Rewriteit AI](https://rewriteit.ai) - Rewrite with Confidence: Enhance Your Writing with AI Technology. [Free]
 - [StudyCrumb](https://studycrumb.com) - Transform text instantly; ensure uniqueness, free unlimited access.. [Free]
