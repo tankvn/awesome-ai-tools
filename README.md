@@ -2930,6 +2930,7 @@ A curated list of awesome AI tools
 - [Genmo AI](https://www.genmo.ai) - Transform text or images into professional videos effortlessly with AI.. [Free]
 - [AI Studios](https://www.deepbrain.io) - Create AI-generated videos using basic text instantly. [Paid]
 - [Runway](https://runwayml.com) - AI-driven platform for high-fidelity, controllable video creation.. [Freemium]
+- [Kling AI](https://kling.ai) - Cinematic text-to-video, image-to-video, motion control, and Image 4.0 creation with official OAuth 2.1 MCP integration.. [Freemium]
 - [Hour One](https://hourone.ai) - Create, manage, and streamline cinematic AI avatar videos with text-to-video generator technology. [Freemium]
 - [ShortMake](https://app.shortmake.com) - ShortMake is a tool that simplifies the process of creating viral videos.. [Freemium]
 - [Flickify](https://www.flickify.com) - Transform text and URLs into engaging videos effortlessly.. [Free Trial]
