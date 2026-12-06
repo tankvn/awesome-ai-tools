@@ -2817,6 +2817,7 @@ A curated list of awesome AI tools
 - [Opus Clip](https://www.opus.pro) - Transform videos into viral shorts effortlessly with AI-driven editing and curation.. [Freemium]
 - [Submagic](https://www.submagic.co) - Effortlessly enhance videos with auto captions, b-rolls, and emojis.. [Paid]
 - [Minvo](https://minvo.pro) - AI-powered tool for effortless video editing and social media management.. [Freemium]
+- [VideoTranslator.org](https://videotranslator.org) - AI video translator and bilingual subtitle editor supporting up to 2-hour videos across 31 languages, with SRT/VTT export, burned-in MP4 rendering, and AI voice dubbing. [Freemium]
 
 ### Video Generators
 
