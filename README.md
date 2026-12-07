@@ -610,6 +610,7 @@ A curated list of awesome AI tools
 - [Findsight AI](https://findsight.ai) - Compare non-fiction ideas from multiple sources.. [Free]
 - [GPT Stick](https://gptstick.kb2a.vn) - Seamlessly summarize, explain, and create content from any website.. [Free]
 - [Sharly AI](https://www.sharly.ai) - Revolutionize document interaction with AI-driven conversational tools.. [Freemium]
+- [SpecStream](https://specstream.ai) - Live web data engine offering Web Search API ($1/1,000 fast), Extract API ($0.80/1,000), structured Deep Search, and hosted MCP server.
 - [Litmaps](https://www.litmaps.com) - Maps of connected papers based on their citations. [Freemium]
 - [Gnod](https://www.gnod.com) - Discover personalized cultural gems across music, art, movies.. [Free]
 - [PaperTalk.io](https://papertalk.io) - PaperTalk.io is a platform that uses Generative AI technology to enhance the understanding of research papers.. [Free]
