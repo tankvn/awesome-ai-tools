@@ -2815,6 +2815,7 @@ A curated list of awesome AI tools
 - [Shorts Goat](https://www.shortsgoat.com) - AI-driven tool for effortless, high-quality short video creation.. [Paid]
 - [Vertical Video Converter](https://verticalvideoconverter.com) - Effortlessly convert landscape videos to vertical formats with AI.. [Freemium]
 - [Opus Clip](https://www.opus.pro) - Transform videos into viral shorts effortlessly with AI-driven editing and curation.. [Freemium]
+- [ClipReap (Free AI Clipper)](https://freeaiclipper.com/) - Free AI video clipping tool that turns YouTube videos, Twitch VODs, and podcasts into 9:16 vertical Shorts with captions and full-frame layouts (no sign-up needed).. [Freemium]
 - [Submagic](https://www.submagic.co) - Effortlessly enhance videos with auto captions, b-rolls, and emojis.. [Paid]
 - [Minvo](https://minvo.pro) - AI-powered tool for effortless video editing and social media management.. [Freemium]
 
