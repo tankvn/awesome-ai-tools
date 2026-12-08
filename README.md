@@ -3939,6 +3939,7 @@ Royalty-Free Music: https://mubert.com/render/pricing?via=beatnc
 - [SparkReceipt](https://sparkreceipt.com) - Streamline receipts, automate accounting, boost efficiency.. [Freemium]
 - [Invxst](https://www.invxstai.com) - AI-driven insights turn complex financial data into actionable summaries.. [Freemium]
 - [Finpilot](https://www.finpilot.ai) - Automate data collection, analysis, and reporting with AI-driven precision.. [Contact for Pricing]
+- [IMBA Wallet Agent API & MCP](https://api-docs.imbawallet.com/agent) - MIT-licensed MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) and OpenAPI 3.0.3 giving AI agents spend-capped virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ digital gift cards with zero crypto-withdrawal endpoints.
 
 ### Project Management
 
