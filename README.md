@@ -1362,6 +1362,7 @@ A curated list of awesome AI tools
 - [Rephrasely](https://rephrasely.com) - Enhances writing, checks plagiarism, supports 100+ languages.. [FreemiumFree Trial]
 - [AI-Text-Humanizer](https://ai-text-humanizer.com) - Transforms AI-generated text into human-like, readable prose.. [Freemium]
 - [Aitohumantext](https://aitohumantext.com) - Humanizes AI-generated text, ensuring natural readability effortlessly.. [Paid]
+- [EndSchool](https://endschool.today) - AI text humanizer with real-time detection scoring, showing actual Pangram detection percentages before and after rewriting.. [Freemium]
 
 ### Storyteller
 
