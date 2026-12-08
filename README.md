@@ -2642,7 +2642,8 @@ A curated list of awesome AI tools
 - [Masterpiece X](https://www.masterpiecex.com) - Revolutionize 3D modeling: AI-driven, VR-ready, unlimited creative potential.. [Free Trial]
 - [Loci](https://www.loci.ai) - Revolutionizes 3D asset management with rapid, precise AI-driven tagging.. [Free Trial]
 - [Polycam](https://poly.cam) - Transform spaces into 3D models with LiDAR and photogrammetry.. [Free Trial]
-- [Sortium](https://www.sortium.com) - Revolutionize 3D asset creation with real-time, API-driven tools.. [Contact for Pricing]
+- [Sortium](https
+- [Mint Modeler](https://mint.gg/) - Generate and revise static 3D models (GLB) from text prompts or reference images, with remote MCP server and a free CC0 3D library. [Freemium]://www.sortium.com) - Revolutionize 3D asset creation with real-time, API-driven tools.. [Contact for Pricing]
 - [Snaptrude](https://www.snaptrude.com) - Collaborative browser-based BIM for architects and interior designers.. [Contact for Pricing]
 - [Assemblio](https://www.assemblio.com) - Transform CAD models into interactive assembly instructions effortlessly.. [Contact for Pricing]
 - [Yellow](https://yellow3d.com) - Revolutionize 3D modeling: AI-driven, animation-ready, collaborative.. [Contact for Pricing]
