@@ -2079,6 +2079,7 @@ A curated list of awesome AI tools
 - [Kittl](https://www.kittl.com) - Empower creativity with AI, templates, and collaboration on a single platform.. [Freemium]
 - [Artbreeder](https://www.artbreeder.com) - Revolutionize digital art creation with AI-powered image blending and customization.. [Freemium]
 - [Aragon AI](https://www.aragon.ai) - Generate professional AI headshots rapidly and affordably.. [Paid]
+- [RemixAvatar](https://remixavatar.com) - Turn your photo and any style reference into a professional headshot or stylized profile picture that still looks like you, without writing prompts. [Freemium]
 - [Ideogram](https://ideogram.ai) - Transform text to stunning visuals with AI, enhancing creativity and collaboration.. [Free]
 - [Ludo](https://ludo.ai) - Revolutionize game development with AI-driven ideation and market insights.. [Freemium]
 - [Typho](https://typho.onelink.me) - AI-driven artistry: Create stunning, personalized portraits from text.. [Free]
