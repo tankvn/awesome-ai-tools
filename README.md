@@ -137,6 +137,7 @@ A curated list of awesome AI tools
 - [MyMemo AI](https://www.mymemo.ai) - Transform digital chaos into an organized, AI-enhanced knowledge oasis.. [Freemium]
 - [Travel Plan AI](https://www.travelplan-ai.com) - Streamline travel planning with AI-generated, customizable itineraries.. [Free]
 - [AIApply](https://aiapply.co) - Your AI-powered job search assistant with personalized applications, interview prep, and professional headshots.. [Free Trial]
+- [CareerBoom](https://careerboom.ai) - AI job search workspace with ATS resume & cover letter builder, job matching, application tracker, and Auto Apply. [Freemium]
 - [Tailor](https://tailor.news) - Revolutionizes news consumption with AI-driven, personalized daily summaries.. [Free]
 - [Gift Matchr](https://giftmatchr.com) - Your personal AI gift Assistant. [Free]
 - [Accountabilabuddy](https://www.summit.im) - Sends simple text reminders to help you stay on track and achieve your objectives.. [Free]
