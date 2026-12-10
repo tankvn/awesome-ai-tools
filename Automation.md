@@ -493,7 +493,7 @@
 - [Snorkel AI](https://snorkel.ai) - Accelerate AI development with programmatic data labeling and curation.. [Contact for Pricing]
 - [UiPath](https://www.uipath.com) - Streamline workflows with AI-driven automation and powerful integrations.. [Contact for Pricing]
 - [AviaryAI](https://www.helloaviary.ai) - Revolutionizing credit union outreach with AI-driven voice agents.. [Contact for Pricing]
-- [Ema](https://www.ema.co) - Revolutionize productivity with AI-driven automated complex workflows.. [Contact for Pricing]
+- [Ema](https://www.ema.ai) - Agentic AI solutions for HR, IT and Finance: AI Employees that complete the work end to end in the systems your teams already use. [Contact for Pricing]
 - [LangChain](https://www.langchain.com) - Revolutionize AI application development, monitoring, and deployment.. [Contact for Pricing]
 - [My Approach](https://buildai.space) - Transform operations with tailored AI, enhancing efficiency and decision-making across industries.. [Free]
 - [Eden AI](https://edenai.co) - Streamline AI integration with diverse models, customization, and cost-effective solutions.. [Free Trial]
