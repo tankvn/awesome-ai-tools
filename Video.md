@@ -151,6 +151,7 @@
 - [Opus Clip](https://www.opus.pro) - Transform videos into viral shorts effortlessly with AI-driven editing and curation.. [Freemium]
 - [Submagic](https://www.submagic.co) - Effortlessly enhance videos with auto captions, b-rolls, and emojis.. [Paid]
 - [Minvo](https://minvo.pro) - AI-powered tool for effortless video editing and social media management.. [Freemium]
+- [HyperFrames Studio](https://hyperframes.studio) - Free AI video editor: create, edit and remake videos from a prompt, your own footage or a reference video, with animated captions. Built on the open-source HyperFrames framework. [Free]
 
 ### Video Generators
 
