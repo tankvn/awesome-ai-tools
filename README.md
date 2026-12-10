@@ -3760,6 +3760,7 @@ Royalty-Free Music: https://mubert.com/render/pricing?via=beatnc
 - [Ad Intel](https://usemadmen.ai) - Unlock competitor ad insights, optimize strategy, boost ROAS.. [Freemium]
 - [Adsby](https://adsby.co) - Maximize ad impact with AI-driven creation, optimization, and keyword suggestions.. [Free Trial]
 - [LeadFox](https://getleadfox.com) - Auto-reply to LinkedIn comments & capture leads while you sleep.. [Paid]
+- [FakeComment](https://fakecomment.net/fake-comment-writer) - AI writer that drafts realistic TikTok, Instagram, YouTube or X comments from a topic or a TikTok link, for use in comment and live chat mockups. [Freemium]
 
 ### Finance
 

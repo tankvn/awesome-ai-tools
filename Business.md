@@ -450,6 +450,7 @@
 - [UserWise](https://userwise.tech) - Streamline customer feedback with AI-driven analysis and actionable insights.. [Freemium]
 - [Ad Intel](https://usemadmen.ai) - Unlock competitor ad insights, optimize strategy, boost ROAS.. [Freemium]
 - [Adsby](https://adsby.co) - Maximize ad impact with AI-driven creation, optimization, and keyword suggestions.. [Free Trial]
+- [FakeComment](https://fakecomment.net/fake-comment-writer) - AI writer that drafts realistic TikTok, Instagram, YouTube or X comments from a topic or a TikTok link, for use in comment and live chat mockups. [Freemium]
 
 ### Finance
 
