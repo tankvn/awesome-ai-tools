@@ -2970,6 +2970,7 @@ A curated list of awesome AI tools
 ### Audio Editing
 
 - [Descript](https://www.descript.com) - Revolutionize content creation with intuitive editing, AI-driven tools, and seamless collaboration.. [Freemium]
+- [Fish Voice](https://fishvoices.com/) - Browser-based multilingual AI text-to-speech and consent-based voice cloning studio with a large community voice library across 30+ languages. [Freemium]
 - [iZotope RX](https://www.izotope.com) - Revolutionize audio with machine learning repair and real-time cleanup.. [Paid]
 - [Krisp](https://krisp.ai) - AI-driven noise cancellation and meeting transcription for clear online communication.. [Freemium]
 - [Fliki](https://fliki.ai) - Transforms text into engaging, lifelike video content with AI.. [Active deal]
