@@ -2668,6 +2668,7 @@ A curated list of awesome AI tools
 - [Unity](https://unity.com) - Craft interactive, dynamic 3D content for AR, VR, mobile, desktop, and web platforms.. [Contact for Pricing]
 - [3DAiLY](https://3daily.ai) - Unleash AI-driven 3D model creation with artist refinement for game-ready characters and a collaborative marketplace.. [Freemium]
 - [AI Figure Generator](https://aifiguregenerator.co/) - Turn photos into collectible 3D action figures and figurines with styled packaging mockups.. [Paid]
+- [Stlify AI](https://stlify.ai/) - Turn a single photo, drawing, or text prompt into a solid, watertight 3D-printable STL, OBJ, GLB, or multi-color 3MF model sized in millimeters, with free browser STL tools and a remote MCP server. [Paid]
 
 
 ## Video
