@@ -658,6 +658,7 @@
 - [AI Expand Image](https://aiexpandimage.org) - Advanced AI-driven tool for seamless, natural image expansion.. [Contact for Pricing]
 - [PixelBin](https://www.pixelbin.io) - Revolutionize digital assets with AI-driven optimization, seamless integration, and global delivery.. [Free Trial]
 - [Bonkers](https://www.getmerlin.in) - All-in-one AI tool for writing, summarizing, coding, and more.. [Freemium]
+- [GrokImage Watermark Remover](https://grokimage.org/gemini-watermark-remover) - Browser-based AI image cleanup tool to remove visible corner badges, logos, and text overlays while preserving 4K detail with pay-as-you-go packs from $4.90 and no monthly subscription.. [Paid]
 
 ### Text To Image
 
