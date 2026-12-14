@@ -2700,6 +2700,8 @@ A curated list of awesome AI tools
 - [Webcam Wonders](https://museclip.ai) - Transform your webcam with real-time enhancements and interactive features.. [Free Trial]
 - [Fotor Video Enhancer](https://www.fotor.com) - Effortlessly enhance video quality with AI-driven sharpness, color correction, and brightness adjustment.. [Free Trial]
 
+- [WeryAI](https://www.weryai.com/ai-video-extender) - All-in-one AI video enhancer and generator offering AI Video Extender, Video Outpainting, 4K Video Upscaler, Video to Anime, and hardcoded Subtitle/Watermark Removal.. [Freemium]
+
 ### Video Editing
 
 - [Video Background Remover](https://videobackgroundremover.org) - Remove video backgrounds without a green screen, using a dedicated upload to queue to export flow.. [Freemium]
