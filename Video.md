@@ -298,6 +298,7 @@
 - [Lesson22](https://www.lesson22.ai) - Transforms articles into engaging videos for diverse learners.. [Freemium]
 - [Animate AI](https://animateai.pro) - Create animated video series swiftly with AI-driven tools.. [Freemium]
 
+- [Santa Says](https://personalizedsantavideo.io/) - Create 35mm-style personalized Santa videos where parents edit every word for free with pronunciation control and upload zero child photos. [Paid]
 
 -----
 Reference
