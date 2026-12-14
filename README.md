@@ -2699,6 +2699,7 @@ A curated list of awesome AI tools
 - [Veed](https://apps.apple.com) - Auto-generate and style video captions effortlessly.. [Free Trial]
 - [Webcam Wonders](https://museclip.ai) - Transform your webcam with real-time enhancements and interactive features.. [Free Trial]
 - [Fotor Video Enhancer](https://www.fotor.com) - Effortlessly enhance video quality with AI-driven sharpness, color correction, and brightness adjustment.. [Free Trial]
+- [Upsampler](https://www.upsampler.app/) - Browser-local AI image and MP4 video 4K upscaler powered by WebGPU and WebCodecs, with zero server uploads and no watermark. [Free]
 
 ### Video Editing
 
