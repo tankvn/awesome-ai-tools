@@ -360,6 +360,8 @@ A curated list of awesome AI tools
 - [Alice](https://www.heyalice.app) - Boost productivity with AI-powered privacy, customization, and app integration.. [Paid]
 - [Sistava](https://sistava.com) - Hire AI agents that run your entire business across sales, marketing, finance, and support. Reach them on Slack, WhatsApp, email, voice, Telegram, API, MCP, A2A, and webhooks. [Paid]
 
+- [Remedy](https://getremedyapp.com) - Chrome extension with free local feed shields (Hide YouTube Shorts, 0ms X spam-bot removal, 47K-domain adult blocker) and optional plain-English AI Vision filtering for X, YouTube, Reddit, Instagram, and Facebook. [Freemium]
+
 ### Research Assistant
 
 - [Price Per Token](https://pricepertoken.com) - Compare LLM API pricing across 300+ models from OpenAI, Anthropic, Google, and 30+ providers. [Free]
