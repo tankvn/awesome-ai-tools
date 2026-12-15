@@ -5113,6 +5113,7 @@ Royalty-Free Music: https://mubert.com/render/pricing?via=beatnc
 - [Krisp](https://krisp.ai) - AI-driven noise cancellation and meeting transcription for clear online communication.. [Freemium]
 - [Chatsimple](https://www.chatsimple.ai) - AI chatbot for 24/7 lead generation and conversion. [Active deal]
 - [echowin](https://echo.win) - Revolutionize call management with AI-powered answering and workflow automation.. [Active deal]
+- [Phoneline.AI](https://phoneline.ai) - 24/7 AI phone receptionist trained on your website for $19/month (300 minutes included, 30-day free trial, no card required). [Free Trial]
 - [eesel AI](https://eesel.ai) - ChatGPT over your Slack, Notion, Google Docs and more. [Freemium]
 - [BrandBastion](https://www.brandbastion.com) - Comprehensive social media management tool offering real-time moderation, sentiment analysis, and automated alerts. [Free Trial]
 - [Chatfuel AI](https://chatfuel.com) - Enhance business communication on WhatsApp, offering features like 24/7 customer interaction, revenue recovery, and data-driven insights. [Freemium]
