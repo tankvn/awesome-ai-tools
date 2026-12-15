@@ -3525,6 +3525,7 @@ Royalty-Free Music: https://mubert.com/render/pricing?via=beatnc
 - [Algolia](https://www.algolia.com) - AI-powered search, instant results, customizable, scalable.. [Freemium]
 - [Make](https://www.make.com) - Streamline workflows with intuitive visual automation across numerous apps and processes.. [Freemium]
 - [Marketing Strategy Generator](https://founderpal.ai) - Unleash tailored marketing strategies in minutes with AI-driven insights and user-friendly templates.. [Paid]
+- [Computer Use Mini](https://github.com/joenayer/computer-use-mini) - Fast Rust MCP server for macOS, Windows, and Linux desktop automation and live Chrome browser control. [Free]
 - [Threado AI](https://www.threado.com) - Enables users to create custom trained AI applications for instant support and query answering.. [Free Trial]
 - [Vimeo AI](https://vimeo.com) - Revolutionize video creation with AI scripting, editing, and teleprompting.. [Paid]
 - [Blizzy AI](https://blizzy.app) - Revolutionize content creation and data analysis with AI-driven insights and collaboration.. [Paid]
