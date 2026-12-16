@@ -2919,6 +2919,7 @@ A curated list of awesome AI tools
 - [FacelessVideos](https://facelessvideos.app/) - Generate faceless short videos with scripts, voiceovers, stock footage, and captions.. [Free Trial]
 - [D-ID](https://www.d-id.com) - Revolutionize content with AI-crafted digital humans and personalized videos, ensuring privacy and realism.. [Free Trial]
 - [AI Fruit](https://aifruit.app) - Create Viral AI Fruit Videos in Seconds.. [Free Trial]
+- [KeyCine](https://keycine.com) - Multi-model AI video studio running 12 named engines (HappyWan, Kling 4.5, Veo 3.1 Fast & Lite, Seedance 2.5, Vidu Q3 Turbo, Hailuo 3 Max) with Start + End Frame transitions and A/B compare. [Paid]
 
 ### Text To Video
 
