@@ -4380,6 +4380,7 @@ Royalty-Free Music: https://mubert.com/render/pricing?via=beatnc
 - [Grammarly](https://app.grammarly.com) - Elevate writing with real-time grammar, tone, and plagiarism checks.. [Freemium]
 - [Coursera](https://www.coursera.org) - Unlock learning: courses, degrees, and certificates online.. [Contact for Pricing]
 - [Duolingo](https://www.duolingo.com) - Master new languages with gamified, personalized learning.. [Freemium]
+- [JLPT Read](https://jlptread.com/japanese-reading) - Japanese graded reading (JLPT N5–N1) with furigana, native audio, and free no-login kanji stroke, furigana converter & PDF worksheet tools. [Freemium]
 - [AI Quiz Generator](https://www.coursebox.ai) - Transforms media into interactive quizzes and courses instantly.. [Free Trial]
 - [ChatGPT](https://chat.openai.com) - Revolutionize interaction, creativity, and innovation with the leader in AI.. [Freemium]
 - [TutorAI](https://www.tutorai.me) - Unleash AI-driven, personalized, and interactive learning for all.. [Freemium]
