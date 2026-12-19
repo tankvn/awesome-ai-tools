@@ -3760,6 +3760,7 @@ Royalty-Free Music: https://mubert.com/render/pricing?via=beatnc
 - [Ad Intel](https://usemadmen.ai) - Unlock competitor ad insights, optimize strategy, boost ROAS.. [Freemium]
 - [Adsby](https://adsby.co) - Maximize ad impact with AI-driven creation, optimization, and keyword suggestions.. [Free Trial]
 - [LeadFox](https://getleadfox.com) - Auto-reply to LinkedIn comments & capture leads while you sleep.. [Paid]
+- [traxy](https://traxy.ai) - AI GTM engine and remote MCP server (`https://api.traxy.ai/api/v1/mcp`) for B2B lead discovery, buying-signal tracking, and LinkedIn/email outbound drafting. [Paid]
 
 ### Finance
 
