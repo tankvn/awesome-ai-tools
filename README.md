@@ -3760,6 +3760,7 @@ Royalty-Free Music: https://mubert.com/render/pricing?via=beatnc
 - [Ad Intel](https://usemadmen.ai) - Unlock competitor ad insights, optimize strategy, boost ROAS.. [Freemium]
 - [Adsby](https://adsby.co) - Maximize ad impact with AI-driven creation, optimization, and keyword suggestions.. [Free Trial]
 - [LeadFox](https://getleadfox.com) - Auto-reply to LinkedIn comments & capture leads while you sleep.. [Paid]
+- [Momentum AI Managed Agents](https://agents.needmomentum.com) - Managed 24/7 AI operators for lead response, qualification, booking, CRM sync, and marketing workflow automation with human oversight. [Paid]
 
 ### Finance
 
