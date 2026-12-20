@@ -6,6 +6,7 @@
   - [SQL](#sql)
 
 ### Code Assistant
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Open-source, self-hosted context plane and MCP server for coding agents (Claude Code, Codex, Cursor, Gemini CLI) that links shared memory, decisions, indexed code, and documents on one server and flags stale lessons when code changes. [Free]
 
 - [MarsCode](https://marscode.com) - Revolutionize coding: real-time assistance, error detection, code optimization.. [Free Trial]
 - [GitHub Copilot](https://github.com) - AI-powered coding assistant offering real-time suggestions, learning from your style.. [Free Trial]
