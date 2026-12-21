@@ -4943,6 +4943,7 @@ Royalty-Free Music: https://mubert.com/render/pricing?via=beatnc
 
 ### SEO
 
+- [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) - Free open-source (MIT) GEO/SEO technical audit MCP server for Claude Code, Codex, and Cursor: locally checks 16 AI crawlers in robots.txt, llms.txt, XML sitemaps, and SSR meta/JSON-LD/page structure + optional SupaSEO cloud GEO tools. [Freemium]
 - [AuditZap](https://auditzap.io) - AI-powered website audit tool that runs 24 checks and generates code-level fix instructions ranked by revenue impact.. [Freemium]
 - [Seo Juice](https://seojuice.io) - Automate SEO internal linking and enhance rankings effortlessly.. [Free Trial]
 - [MarketMuse](https://www.marketmuse.com) - Revolutionize content strategy with AI-driven research, planning, and optimization.. [Freemium]
