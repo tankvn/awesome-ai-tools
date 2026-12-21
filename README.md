@@ -6168,6 +6168,7 @@ Royalty-Free Music: https://mubert.com/render/pricing?via=beatnc
 - [Prototyper](https://www.getaprototype.com) - Transform ideas into code effortlessly with AI-driven prototyping, collaboration, and versatile framework support.. [Paid]
 - [15-minute Business Plans](https://www.15minutebusinessplans.com) - AI-driven strategy crafting in minutes for entrepreneurs on the go.. [Paid]
 
+- [databrokers1](https://isgudtek.github.io/databrokers1/) - Free calculator estimating what your company's operational data, code and CAD files are worth to AI labs, with a comparison of 5 licensing programs (bands, eligibility, privacy handling).. [Free]
 ### Real Estate
 
 - [Redactable](https://redactable.com) - Automated AI tool for fast, secure document redaction.. [Paid]
