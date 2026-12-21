@@ -2817,6 +2817,7 @@ A curated list of awesome AI tools
 - [Opus Clip](https://www.opus.pro) - Transform videos into viral shorts effortlessly with AI-driven editing and curation.. [Freemium]
 - [Submagic](https://www.submagic.co) - Effortlessly enhance videos with auto captions, b-rolls, and emojis.. [Paid]
 - [Minvo](https://minvo.pro) - AI-powered tool for effortless video editing and social media management.. [Freemium]
+- [WipeText](https://wipetext.com/) - Online tool for removing hardcoded subtitles, captions, and logos or blurring faces directly in your browser. [Freemium]
 
 ### Video Generators
 
