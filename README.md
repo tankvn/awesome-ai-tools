@@ -174,6 +174,7 @@ A curated list of awesome AI tools
 - [PromptInterface.ai](https://www.promptinterface.ai) - Unlock AI-driven productivity with customized, form-based prompt engineering.. [Free Trial]
 - [Dream Decoder](https://dreamdecoder.me) - Unlock your dreams: AI-powered, personalized, confidential dream interpretation.. [Free]
 - [RightJoin](https://rightjoin.co) - Ace job interviews with AI-driven personalized practice and instant feedback.. [Free Trial]
+- [OfferWoo](https://offerwoo.com/en/) - Resume-grounded EN/ZH AI interview prep and live cue assistant for macOS 15+ and Web. [Free Trial]
 - [Hey Internet](https://heyinternet.ai) - Transforms text messaging into an AI-driven personal assistant for instant, tailored support.. [Free Trial]
 - [Sidekick](https://sidekickai.com) - Optimize scheduling, enhance communication, boost productivity.. [Freemium]
 - [EchoFox](https://echofox.pro) - Transform WhatsApp voice messages to text instantly, ensuring privacy across 90+ languages.. [Paid]
