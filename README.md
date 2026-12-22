@@ -78,6 +78,7 @@ A curated list of awesome AI tools
 
 
 ## Productivity Tools
+- [Image to Excel](https://imagetoexcel.io/) - AI-powered OCR web tool for converting images, receipts, and multi-page scanned PDFs into formula-ready Excel (`.xlsx`) and CSV spreadsheets.
 
 ### Personal Assistant
 - [Undetectable ChatGPT Chrome Extension](https://chromewebstore.google.com) - Invisible ChatGPT integration for seamless, discreet browsing.. [Free]
