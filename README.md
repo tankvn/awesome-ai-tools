@@ -699,6 +699,7 @@ A curated list of awesome AI tools
 - [GummySearch](https://gummysearch.com) - Unlock Reddit's potential for market insights with AI-driven research.. [Freemium]
 - [Desearch](https://desearch.ai) – Decentralized AI search for real time X Twitter and Web data. [Freemium]
 - [Rizzy Agent](https://rizzyagent.ai) – Unlock X Twitter lead generation and outreach with an AI powered agent. [Freemium]
+- [Stealthified](https://stealthified.com) - AI text humanizer and free GPTZero-powered AI detector (25 daily checks) with open 1,485-rewrite benchmark and MCP server. [Freemium]
 
 ### Spreadsheets
 
