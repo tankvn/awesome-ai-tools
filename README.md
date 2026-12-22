@@ -1482,6 +1482,7 @@ A curated list of awesome AI tools
 - [Trolly.ai](https://trolly.ai) - Unleash productivity with AI-driven automation and insightful analytics.. [Free Trial]
 - [Voilà](https://www.getvoila.ai) - AI enhances productivity with cross-platform tools for writing.. [Freemium]
 - [Buffer](https://buffer.com) - Streamline social media management, analyze engagement, automate scheduling.. [Freemium]
+- [PostEverywhere](https://posteverywhere.ai) - AI-powered social media scheduling and cross-posting platform across LinkedIn, X, Instagram, TikTok, YouTube, and Threads. [Freemium]
 - [Writio](https://writio.com) - Writio is a sophisticated yet user-friendly AI-based writing tool designed to assist users in creating fresh content consistently. . [Paid]
 - [SEOWriteX](https://seowritex.com) - Revolutionize content creation with SEO-optimized, AI-driven versatility across languages.. [Free Trial]
 - [Blizzy AI](https://blizzy.app) - Revolutionize content creation and data analysis with AI-driven insights and collaboration.. [Paid]
