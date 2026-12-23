@@ -359,6 +359,7 @@ A curated list of awesome AI tools
 - [Screentime](https://screentime.monitup.com) - Optimize screen time, boost productivity with AI insights.. [Free Trial]
 - [Alice](https://www.heyalice.app) - Boost productivity with AI-powered privacy, customization, and app integration.. [Paid]
 - [Sistava](https://sistava.com) - Hire AI agents that run your entire business across sales, marketing, finance, and support. Reach them on Slack, WhatsApp, email, voice, Telegram, API, MCP, A2A, and webhooks. [Paid]
+- [NanoGPT](https://nano-gpt.com) - Pay-as-you-go access to 1,300+ text, image, video and audio AI models with an OpenAI-compatible API; balance can be topped up by card or crypto, including Nano (XNO), Bitcoin and Monero. [Freemium]
 
 ### Research Assistant
 
