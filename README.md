@@ -5962,6 +5962,8 @@ Royalty-Free Music: https://mubert.com/render/pricing?via=beatnc
 - [Photomath](https://photomath.com) - Transforms smartphones into instant math problem solvers.. [Paid]
 - [Eduaide.Ai](https://www.eduaide.ai) - Revolutionize education with AI: lesson planning, personalized feedback, efficient assessments.. [Freemium]
 
+- [SkillXM 练学宝](https://skillxm.cn) - Primary-school teaching tools for Chinese and math practice, question generation and worksheets (Chinese UI).. [Freemium]
+
 ### Startup Tools
 
 - [Aurora](https://tryaurora.io) - AI-driven market research tool delivering instant, expert business insights.. [Paid]
