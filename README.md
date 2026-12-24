@@ -2022,6 +2022,7 @@ A curated list of awesome AI tools
 - [DALL·E 3](https://openai.com) - Revolutionize imagery with AI: from text prompts to vivid visuals.. [Contact for Pricing]
 - [Stable Diffusion](https://stability.ai) - Deep learning text-to-image model.. [Freemium]
 - [Blacktooth AI](https://www.blacktooth.ai) - Unified AI platform for content creation, analysis, and customization.. [Paid]
+- [MartLLM](https://martllm.com) - One API key for 1,462 image, video, music and speech models, so image and video output comes from the cheapest live seller at the moment.. [Paid]
 - [Playground AI](https://playgroundai.com) - Unleash creativity with AI-driven image creation and intuitive editing.. [Freemium]
 - [NightCafe Studio](https://creator.nightcafe.studio) - Unleash AI-driven art creation, no skills required, endless styles.. [Freemium]
 - [MidJourney Prompt Helper](https://prompt.noonshot.com) - Unleash AI artistry with intuitive prompt crafting and optimization.. [Free]
