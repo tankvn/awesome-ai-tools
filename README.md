@@ -3769,6 +3769,7 @@ Royalty-Free Music: https://mubert.com/render/pricing?via=beatnc
 - [Anaplan](https://www.anaplan.com) - Revolutionize planning: Connect, model, and forecast across all business areas.. [Contact for Pricing]
 - [DoNotPay](https://donotpay.com) - AI-driven legal tool fighting fees, protecting privacy, saving money.. [Paid]
 - [Uptrends.ai](https://app.uptrends.ai) - The first AI stock market news monitoring platform made for DIY investors. Uptrends.ai analyzes chatter to help you find the trends & events that matter.. [Active deal]
+- [FinHot](https://finhot.wangdada8208.xyz/en) - Free bilingual China and global financial news intelligence with ranked hot topics, daily/weekly briefings, RSS feeds, a keyless REST API (OpenAPI 3.1), and a remote MCP server for AI agents. [Free]
 - [hoopsAI](https://www.hoopsai.com) - Unlock personalized, AI-driven trading insights across multiple assets.. [Free]
 - [BigShort](https://bigshort.com) - Comprehensive stock market analytics and trading platform designed to help traders navigate the complexities of the market.. [Paid]
 - [Coinfeeds](https://www.coinfeeds.ai) - AI-driven platform for crypto insights and personalized news.. [Contact for Pricing]
