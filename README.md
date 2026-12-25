@@ -2820,6 +2820,7 @@ A curated list of awesome AI tools
 
 ### Video Generators
 
+- [aivd.ai](https://aivd.ai) - Multi-model AI video generator supporting Kling 3.0, Sora 2, Veo 3.1, Hailuo 2.3, Seedance 2.0, Wan 2.6, and Vidu Q3 for text-to-video and image-to-video, plus a free remote MCP server. [Paid]
 - [Vid.AI](https://vid.ai) - AI-driven tool simplifies video creation and editing.. [Paid]
 - [Synthesia](https://www.synthesia.io) -  Create professional AI-powered videos with customizable avatars and voiceovers in minutes.. [Paid]
 - [Pictory](https://pictory.ai) - Transform text into polished videos effortlessly; edit with ease.. [Free Trial]
