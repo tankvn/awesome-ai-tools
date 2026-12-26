@@ -1437,6 +1437,7 @@
 - [Teachguin](https://teachguin.ai) - AI assistant for lesson planning, diverse feedback widgets, and standard features like screen sharing and whiteboarding. [Free]
 - [Reiki](https://reiki.web3go.xyz) - AI-driven tool for real-time energy healing and personalized plans.. [Contact for Pricing]
 - [AI Japanese Tutor](https://www.aijapanesetutor.org) - Free AI voice chat bot for Japanese conversation practice in a variety of role-play scenarios. Learn JLPT vocabulary, grammar and Japanese verb conjugations with our speech recognition-based exercises. [Free]
+- [Lingo Arena](https://lingo-arena.com) - AI-assisted language learning platform for English and French (CEFR A1–C2) and Japanese (JLPT N5–N1) with vocabulary, grammar, listening, speaking, reading, writing, and real-time conversation correction.
 
 ### E-commerce
 
