@@ -3940,6 +3940,8 @@ Royalty-Free Music: https://mubert.com/render/pricing?via=beatnc
 - [Invxst](https://www.invxstai.com) - AI-driven insights turn complex financial data into actionable summaries.. [Freemium]
 - [Finpilot](https://www.finpilot.ai) - Automate data collection, analysis, and reporting with AI-driven precision.. [Contact for Pricing]
 
+- [Shuka Planet](https://shukaplanet.com/) - Compare daily AI subscription prices (ChatGPT Plus, Claude, Gemini, Grok) with median market rates, warranty and payment-troubleshooting notes, plus an API price lookup and cost calculator. [Free]
+
 ### Project Management
 
 - [ClickUp](https://clickup.com) - Streamline tasks, docs, and collaboration effortlessly.. [Freemium]
