@@ -3202,6 +3202,7 @@ A curated list of awesome AI tools
 - [Jukebox](https://openai.com) - Revolutionizes music creation with AI, generating diverse genres and styles with singing.. [Contact for Pricing]
 - [Soundverse.ai](https://www.soundverse.ai) - AI-powered music creation and editing for all skill levels.. [Contact for Pricing]
 - [Emvoice](https://emvoiceapp.com) - Generate realistic vocal tracks with advanced AI for music production.. [Paid]
+- [Music AI Analyzer](https://musicaianalyzer.com/) - Free client-side browser BPM, musical key, and Camelot Wheel analyzer with AI style breakdown and copy-ready prompts for Suno, Udio, and ACE Music v1 Flash. [Freemium]
 
 ================= Advertisement ================  
 Best AI Music: https://mubert.com/render/pricing?via=beatnc  
