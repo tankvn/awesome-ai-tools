@@ -2702,6 +2702,7 @@ A curated list of awesome AI tools
 
 ### Video Editing
 
+- [AnyMotion](https://anymotion.im) - Browser-based AI video editor with automatic silence and retake removal, word-synced captions in 30+ languages, and 9:16 Shorts reframing. [Freemium]
 - [Video Background Remover](https://videobackgroundremover.org) - Remove video backgrounds without a green screen, using a dedicated upload to queue to export flow.. [Freemium]
 - [Vid.AI](https://vid.ai) - AI-driven tool simplifies video creation and editing.. [Paid]
 - [Adobe Premiere Pro](https://www.adobe.com) - Transform videos with AI, edit, mix audio, and color grade.. [Paid]
