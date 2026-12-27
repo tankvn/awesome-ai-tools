@@ -3205,7 +3205,8 @@ A curated list of awesome AI tools
 
 ================= Advertisement ================  
 Best AI Music: https://mubert.com/render/pricing?via=beatnc  
-Royalty-Free Music: https://mubert.com/render/pricing?via=beatnc  
+Royalty-Free Music: https://mubert.com/render/pricing?via=beatnc
+- [Grok Music](https://grokmusic.io/) - Independent browser-based AI song generator and vocal cover studio for prompts/lyrics-to-song, covers, extensions, and stem splitting. [Freemium]  
 
 ### Transcriber
 
