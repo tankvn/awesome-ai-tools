@@ -360,6 +360,8 @@ A curated list of awesome AI tools
 - [Alice](https://www.heyalice.app) - Boost productivity with AI-powered privacy, customization, and app integration.. [Paid]
 - [Sistava](https://sistava.com) - Hire AI agents that run your entire business across sales, marketing, finance, and support. Reach them on Slack, WhatsApp, email, voice, Telegram, API, MCP, A2A, and webhooks. [Paid]
 
+- [DailyFate](https://dahdaw213.github.io/dailyfate-site/) - Free local-first bilingual (EN/ZH) morning companion and mental strength web app with 4 adaptive voices, 2-minute atomic habits, 7-day guided journeys, and watercolor reflection cards.
+
 ### Research Assistant
 
 - [Price Per Token](https://pricepertoken.com) - Compare LLM API pricing across 300+ models from OpenAI, Anthropic, Google, and 30+ providers. [Free]
