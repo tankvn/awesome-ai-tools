@@ -699,7 +699,7 @@ A curated list of awesome AI tools
 - [GummySearch](https://gummysearch.com) - Unlock Reddit's potential for market insights with AI-driven research.. [Freemium]
 - [Desearch](https://desearch.ai) – Decentralized AI search for real time X Twitter and Web data. [Freemium]
 - [Rizzy Agent](https://rizzyagent.ai) – Unlock X Twitter lead generation and outreach with an AI powered agent. [Freemium]
-- [IPtorch](https://iptorch.com) - Mechanical prior-art patent search and verbatim claim-chart generator across 7.2M US grants (1976+) and EP publications (Dec 1978+), with a free hosted MCP server. [Freemium]
+- [IPtorch](https://iptorch.com) - Mechanical prior-art patent search and verbatim claim-chart generator across 6.2M US grants (1976+) and EP publications (Dec 1978+), with a free hosted MCP server. [Freemium]
 
 ### Spreadsheets
 
