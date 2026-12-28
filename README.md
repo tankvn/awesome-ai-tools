@@ -3949,6 +3949,7 @@ Royalty-Free Music: https://mubert.com/render/pricing?via=beatnc
 - [IngestAI](https://ingestai.io) - One-stop shop for anyone looking to leverage AI.. [Freemium]
 - [Roamaround](https://www.roamaround.io) - Unleash insights with AI-driven data mapping and collaborative visualization.. [Free]
 - [Taskade](https://www.taskade.com) - Unify team productivity with AI-driven task management and collaboration.. [Freemium]
+- [Alook](https://alook.ai) - Open-source (Apache-2.0) multiplayer team chat workspace where teammates and local AI coding agents collaborate in shared channels. [Free / Open Source]
 - [Soofy](https://soofy.io) - Streamline tasks, analyze data, enhance decision-making with AI-powered efficiency.. [Free Trial]
 - [Jigso](https://www.jigso.io) - Optimize tasks, automate alerts, and retrieve data seamlessly.. [Freemium]
 - [Pebblely](https://app.pebblely.com) - Unleash AI-driven insights and automation for enhanced productivity across sectors.. [Free Trial]
