@@ -5836,6 +5836,7 @@ Royalty-Free Music: https://mubert.com/render/pricing?via=beatnc
 - [Wisdomise](https://wisdomise.io) - Revolutionize crypto trading with AI-driven insights and automation.. [Paid]
 - [Momentum Radar](https://momentumradar.com) - Elevate your trading with cutting-edge market analysis and insights.. [Freemium]
 - [AllMind AI](https://allmindinvestments.com) - Revolutionize investing with real-time AI-driven stock insights.. [Freemium]
+- [Analogues](https://analogues.com/tools/) - 11 free no-account browser options calculators, 8 daily US market data hubs (max pain, CFTC COT, 13F, insider buying, earnings, analogues, sectors, Treasury auctions), and a free read-only public MCP connector covering 168 US stocks and ETFs. Research and education tool, not investment advice. [Freemium]
 
 ### Legal
 
