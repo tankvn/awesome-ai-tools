@@ -1753,6 +1753,7 @@ A curated list of awesome AI tools
 - [PicNotes](https://picnotes.framer.ai) - Transform images to editable text and summaries swiftly, with handwriting recognition.. [Paid]
 - [Video Notes TLDR](https://www.videonotestldr.com) - AI-powered tool summarizing YouTube videos with timestamps efficiently.. [Freemium]
 - [YouTube Transcript AI Summary](https://chromewebstore.google.com) - Transform YouTube videos into concise, AI-powered summaries effortlessly.. [Free Trial]
+- [GetYouTubeTranscript](https://getyoutubetranscript.com) - Get the transcript of a YouTube video in any caption language it has, then summarize or chat with it.. [Freemium]
 
 
 ## Image Tools
