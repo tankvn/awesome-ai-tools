@@ -2422,6 +2422,7 @@ A curated list of awesome AI tools
 - [FastHeadshot](https://fastheadshot.com) - Transform casual photos into professional headshots in seconds.. [Freemium]
 - [ECFotos](https://ecfotos.com) - Complete AI photo suite for e-commerce. Edit 1 or batch 100+. Background removal, shadow, translator, eraser & more. Amazon/Shopify ready. Try 10 free, no card.. [Freemium]
 - [ImagesArt.ai](https://imagesart.ai/) - Generate and edit AI images with multiple models, prompt tools, and style presets.. [Free Trial]
+- [APEXER](https://apexerai.com/en) - E-commerce visual production and store operations workflow platform offering 17 product photo, virtual try-on, detail-page, and product-video workflows plus 7 free zero-upload browser preflight utilities. [Freemium]
 
 ### Text To Image
 
