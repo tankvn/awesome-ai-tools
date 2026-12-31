@@ -4752,6 +4752,8 @@ Royalty-Free Music: https://mubert.com/render/pricing?via=beatnc
 
 ### E-commerce
 
+- [WareRushAI](https://warerushai.com) - AI-native European multichannel e-commerce & warehouse operations hub unifying multi-warehouse stock sync, automated EU VAT invoicing, 60+ courier integrations, and OAuth 2.1 Remote MCP. [Freemium]
+
 - [FusionAds.ai](https://l.fusionos.ai) - Revolutionize ad creation and testing with AI-powered efficiency.. [Free Trial]
 - [Drift](https://www.drift.com) - Revolutionize customer engagement with AI-driven, real-time conversational marketing.. [Paid]
 - [ViSenze](https://www.visenze.com) - Revolutionize e-commerce with AI-driven smart search and insights.. [Contact for Pricing]
