@@ -363,6 +363,7 @@ A curated list of awesome AI tools
 ### Research Assistant
 
 - [Price Per Token](https://pricepertoken.com) - Compare LLM API pricing across 300+ models from OpenAI, Anthropic, Google, and 30+ providers. [Free]
+- [SuperToken](https://supertoken.id/pricing/) - Prepaid OpenAI- and Anthropic-compatible API gateway routing 20 paid AI models through one endpoint, with QRIS, Virtual Account, debit, and USDC billing. [Paid]
 - [Gnomi App](https://www.gnomi.com) - Unlock global perspectives, customize content, and engage with a diverse community in real-time.. [Free]
 - [Consensus](https://consensus.app) - Unlock expert knowledge: AI-powered, ad-free research from 200M+ scientific papers.. [Freemium]
 - [BGPT MCP](https://bgpt.pro) - Search scientific papers built from full-text experimental data via hosted MCP server. 50 free searches, no API key needed. [Free]
