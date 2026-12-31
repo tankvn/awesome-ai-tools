@@ -2236,6 +2236,7 @@ A curated list of awesome AI tools
 - [Image2Prompts](https://image2prompts.com) - Free image-to-prompt generator optimized for Nano Banana.. [Freemium]
 - [Foundation Men](https://foundationmen.com) - AI-Powered Grooming Image Tools for the Modern Man ..[Free Trial]
 - [URL to Design.md](https://urltodesign.md) - Generate an AI-ready DESIGN.md from any public website URL. ..[Free Trial]
+- [Image2-6.app](https://image2-6.app/) - GPT Image 2.6 AI image generator and commercial product photo editor with multi-reference 1K-4K editing and 6 free browser image tools. [Freemium]
 
 ### Image Editing
 
