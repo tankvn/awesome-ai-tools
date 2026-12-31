@@ -8126,3 +8126,4 @@ Reference
 <!-- ai-manifest-ref 2025-09-20T13:27:46.541Z -->
 - [AI Manifest](https://ai-manifest.org) - Optional reference for /.well-known/ai.json + OpenAPI/JSON Schema discovery (with MCP/agents.json mapping)
 - [WellKnownAI](https://wellknownai.org) - Registry/spec examples and public snapshots (no PII; mirroring allowed)
+- [Design Context](https://neocortexai.in/design-context) - Chrome extension that extracts DESIGN.md design systems, color/font tokens, and Tailwind v4 CSS variables from any webpage.
